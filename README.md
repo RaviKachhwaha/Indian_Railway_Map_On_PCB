@@ -1,6 +1,6 @@
 <h1 align="center">
   <br>
-  <img src="https://github.com/RaviKachhwaha/Indian_Railway_Map_On_PCB/blob/main/docs/3d_top_render.png" alt="docs/3d_top_render.png">
+  <img src="https://github.com/RaviKachhwaha/Indian_Railway_Map_On_PCB/blob/main/Docs/3d_top_render.png" alt="Docs/3d_top_render.png">
 
   <br>
   Indian Railway Map on PCB
@@ -12,13 +12,13 @@ A fully accurate and latest Indian Railway Map on PCB (2026).
 
 | Front Render | Back Render | 
 | --- | --- |
-| ![](https://github.com/RaviKachhwaha/Indian_Railway_Map_On_PCB/blob/main/docs/3d_top_render.png) | ![](https://github.com/RaviKachhwaha/Indian_Railway_Map_On_PCB/blob/main/docs/3d_bottom_render.png) | 
+| ![](https://github.com/RaviKachhwaha/Indian_Railway_Map_On_PCB/blob/main/Docs/3d_top_render.png) | ![](https://github.com/RaviKachhwaha/Indian_Railway_Map_On_PCB/blob/main/Docs/3d_bottom_render.png) | 
 
 ## Reference Map
 
 Here are the reference map download from the official Indian Railway website,
 
-![](https://github.com/RaviKachhwaha/Indian_Railway_Map_On_PCB/blob/main/docs/Railway_Map_eng-23rdEdn2026.png)
+![](https://github.com/RaviKachhwaha/Indian_Railway_Map_On_PCB/blob/main/Docs/Railway_Map_eng-23rdEdn2026.png)
 
 ## Features
 - **Full Indian Railway Map** - It have every track and every track related thing in Map of Indian Railway.
@@ -26,7 +26,7 @@ Here are the reference map download from the official Indian Railway website,
 
 
 ## PCB Design 
-| ![](https://github.com/RaviKachhwaha/Indian_Railway_Map_On_PCB/blob/main/docs/pcb_layout_2d.png) |
+| ![](https://github.com/RaviKachhwaha/Indian_Railway_Map_On_PCB/blob/main/Docs/pcb_layout_2d.png) |
 |--- |  
 
 
