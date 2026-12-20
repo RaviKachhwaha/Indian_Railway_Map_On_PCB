@@ -18,7 +18,7 @@ A fully accurate and latest Indian Railway Map on PCB (2026).
 
 Here are the reference map download from the official Indian Railway website,
 
-![](https://github.com/RaviKachhwaha/Indian_Railway_Map_On_PCB/blob/main/docs/Railway Map_eng-23rdEdn2026.png)
+![](https://github.com/RaviKachhwaha/Indian_Railway_Map_On_PCB/blob/main/docs/Railway_Map_eng-23rdEdn2026.png)
 
 ## Features
 - **Full Indian Railway Map** - It have every track and every track related thing in Map of Indian Railway.
