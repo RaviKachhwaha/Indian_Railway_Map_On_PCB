@@ -30,7 +30,7 @@ Here are the reference map download from the official Indian Railway website,
 |--- |  
 
 
- ### The PCB is 2 layers with dimensions   x  mm, made to be easily useable for anyone.  
+ ### The PCB is 2 layers with dimensions 154.30x169.90mm, made to be easily useable for anyone.  
 
  ### All the PCB files are [here](https://github.com/RaviKachhwaha/Indian_Railway_Map_On_PCB/blob/main) 
 
